@@ -1,0 +1,8 @@
+.envrc
+.terraform
+.terraform.*
+terraform.tfstate*
+*.tfvars
+node_modules
+.idea
+.DS_Store

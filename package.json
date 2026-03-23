@@ -1,0 +1,8 @@
+{
+    "name": "vapidkeys",
+    "private": true,
+    "dependencies": {
+        "@aws-sdk/client-ssm": "^3.940.0",
+        "web-push": "^3.6.7"
+    }
+}
